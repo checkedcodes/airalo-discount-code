@@ -1,6 +1,6 @@
 # Airalo Discount Code (December 2026)
 
-**Updated 18 December 2026: the current Airalo referral code is LOGAN7310.**
+**Updated 24 December 2026: the current Airalo referral code is LOGAN7310.**
 
 New Airalo customers get **US$3 off a first eSIM** (A$5 in Australia, £2.50 in the UK).
 
@@ -13,7 +13,7 @@ New Airalo customers get **US$3 off a first eSIM** (A$5 in Australia, £2.50 in 
 | Where to enter the code | The "Referral or voucher code" box at sign-up, or at checkout |
 | Who can use it | New Airalo customers, on a first order |
 | What it does not cover | Later orders, or an order that already uses another discount |
-| Last checked | 18 December 2026 |
+| Last checked | 24 December 2026 |
 
 ## How to use it
 
